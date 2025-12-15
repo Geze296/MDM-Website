@@ -10,6 +10,7 @@ export default function CaseStudiesPage() {
     {
       client: "Allusion Barber Shop",
       industry: "Barber Shop",
+      url:"https://allusionsbarbershop.com/",
       challenge:
         "Their website looked like it belonged to another decade. It featured pixelated photos, broken links, and inconsistent fonts (including Comic Sans). Navigation was confusing, key information was buried, and there was no real sense of branding or professionalism.",
       solution:
@@ -21,11 +22,12 @@ export default function CaseStudiesPage() {
       ],
       testimonial:
         "MySource completely transformed our online presence. We went from barely visible to dominating local search results.",
-      image: "luxury+mountain+lodge+hotel",
+      image: "allusion.png",
     },
     {
       client: "Air Jamaica",
       industry: "Virtual Airline",
+      url:"https://www.airjamaicavirtual.org/",
       challenge:
         "Outdated Static Website: What was once a basic website could no longer support the interactive simulations, booking systems, and user-driven features central to the brand.",
       solution:
@@ -37,11 +39,12 @@ export default function CaseStudiesPage() {
       ],
       testimonial:
         "The team at MySource understood our brand and helped us tell our story in a way that resonates with adventure seekers.",
-      image: "outdoor+adventure+kayaking+mountains",
+      image: "airjamica.png",
     },
     {
       client: "Lifted Meds",
       industry: "Cannabist",
+      url:"https://liftedmeds.com/",
       challenge: "Content implementation was weak: product categories were unclear, copy lacked hierarchy or clarity, there were broken links or missing information.",
       solution:
         "These improvements transformed the site from a confusing, low-credibility presence into a streamlined digital asset aligned with Lifted Meds goals.",
@@ -52,7 +55,7 @@ export default function CaseStudiesPage() {
       ],
       testimonial:
         "Our customers are more engaged than ever. The email campaigns and social content have been game-changers for our business.",
-      image: "modern+coffee+shop+interior+cozy",
+      image: "liftedmeds.png",
     }
   ]
 
@@ -126,13 +129,15 @@ export default function CaseStudiesPage() {
                 </div>
 
                 <div className={`animate-fade-in ${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-                    <img
-                      src={`/.jpg?height=500&width=700&query=${study.image}`}
-                      alt={study.client}
-                      className="object-cover w-full h-full"
-                    />
-                  </div>
+                  <a href={study.url} target="_blank">
+                    <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl bg-gray-100">
+                      <img
+                        src={`/case-studies/${study.image}`}
+                        alt={study.client}
+                        className="object-contain w-full h-full"
+                      />
+                    </div>
+                  </a>
                 </div>
               </div>
             ))}

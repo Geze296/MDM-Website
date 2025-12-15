@@ -7,24 +7,9 @@ import { ArrowRight, Search, Code, Share2, Mail, Palette, BarChart3, CheckCircle
 export default function ServicesPage() {
   const services = [
     {
-      id: "seo",
-      icon: Search,
-      title: "Search Engine Optimization (SEO)",
-      description: "Dominate search rankings and attract more qualified leads with our comprehensive SEO services.",
-      features: [
-        "Local SEO for Montana businesses",
-        "Keyword research and strategy",
-        "On-page optimization",
-        "Technical SEO audits",
-        "Link building and outreach",
-        "Monthly performance reporting",
-      ],
-      benefits:
-        "Increase organic traffic by an average of 250% within 6 months. Our SEO strategies are proven to boost visibility and drive qualified leads to your business.",
-    },
-    {
       id: "web-design",
       icon: Code,
+      image: "web-development.png",
       title: "Web Development",
       description: "Beautiful, high-performing websites that captivate visitors and convert them into customers.",
       features: [
@@ -39,8 +24,26 @@ export default function ServicesPage() {
         "Your website is your digital storefront. We create stunning, fast-loading websites that provide exceptional user experiences and drive conversions.",
     },
     {
+      id: "seo",
+      icon: Search,
+      image: "seo.png",
+      title: "Search Engine Optimization (SEO)",
+      description: "Dominate search rankings and attract more qualified leads with our comprehensive SEO services.",
+      features: [
+        "Local SEO for Montana businesses",
+        "Keyword research and strategy",
+        "On-page optimization",
+        "Technical SEO audits",
+        "Link building and outreach",
+        "Monthly performance reporting",
+      ],
+      benefits:
+        "Increase organic traffic by an average of 250% within 6 months. Our SEO strategies are proven to boost visibility and drive qualified leads to your business.",
+    },
+    {
       id: "social-media",
       icon: Share2,
+      image: "smm.png",
       title: "Social Media Management",
       description: "Build your brand, engage your audience, and drive business results across all social platforms.",
       features: [
@@ -57,6 +60,7 @@ export default function ServicesPage() {
     {
       id: "email-marketing",
       icon: Mail,
+      image: "email.png",
       title: "Email Marketing",
       description: "Personalized email campaigns that nurture leads, build relationships, and generate revenue.",
       features: [
@@ -73,6 +77,7 @@ export default function ServicesPage() {
     {
       id: "graphic-design",
       icon: Palette,
+      image: "graphics.png",
       title: "Graphic Design",
       description:
         "Stunning visual content that captures attention, communicates your message, and strengthens your brand.",
@@ -91,6 +96,7 @@ export default function ServicesPage() {
       id: "content-creation",
       icon: BarChart3,
       title: "Content Creation",
+      image: "content.png",
       description: "Compelling content that resonates with your audience, establishes authority, and drives action.",
       features: [
         "Content strategy development",
@@ -167,13 +173,24 @@ export default function ServicesPage() {
                   </Button>
                 </div>
                 <div className={`animate-fade-in ${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
+                  {/* <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
                     <img
-                      src={`/.jpg?height=500&width=700&query=${service.title.toLowerCase().replace(/\s+/g, "+")}`}
+                      // src={`/.jpg?height=500&width=700&query=${service.title.toLowerCase().replace(/\s+/g, "+")}`}
+                      src={`/services/${service.image}`}
                       alt={service.title}
                       className="object-cover w-full h-full"
                     />
+                  </div> */}
+                  <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl group">
+                    <img
+                      src={`/services/${service.image}`}
+                      alt={service.title}
+                      className="object-cover w-full h-full transition-transform duration-700 ease-out group-hover:scale-110"
+                    />
+
+                    <div className="absolute inset-0 bg-black/0 transition-colors duration-700 group-hover:bg-black/20" />
                   </div>
+
                 </div>
               </div>
             ))}

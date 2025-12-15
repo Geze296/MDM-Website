@@ -66,19 +66,19 @@ export default function HomePage() {
   const testimonials = [
     {
       name: "Sarah Johnson",
-      company: "Mountain View Lodge",
+      company: "Allusion Barber Shop",
       content: "MySource transformed our online presence. Our bookings increased by 150% in just six months!",
       rating: 5,
     },
     {
       name: "Michael Chen",
-      company: "Glacier Peak Outfitters",
+      company: "Airjamaica Virtual",
       content: "Professional, responsive, and results-driven. Best marketing partner we've ever had.",
       rating: 5,
     },
     {
       name: "Emily Rodriguez",
-      company: "Whitefish Coffee Co.",
+      company: "Lifted Meds",
       content: "Their SEO expertise put us on the map. We now rank #1 for all our target keywords.",
       rating: 5,
     },
@@ -104,6 +104,8 @@ export default function HomePage() {
       <Header />
 
       {/* Hero Section */}
+      {/* <section className="relative min-h-[85vh] pt-32 pb-24 lg:min-h-[90vh] lg:pt-40 lg:pb-32 overflow-hidden bg-gradient-to-br from-primary via-primary to-primary/90"> */}
+
       <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden bg-gradient-to-br from-primary via-primary to-primary/90">
         <div className="absolute inset-0 bg-[url('/abstract-digital-network.png')] opacity-10 bg-cover bg-center" />
         <div className="container relative mx-auto px-4 lg:px-8">
