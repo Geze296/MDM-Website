@@ -41,21 +41,22 @@ export default function ServicesPage() {
         "Increase organic traffic by an average of 250% within 6 months. Our SEO strategies are proven to boost visibility and drive qualified leads to your business.",
     },
     {
-      id: "social-media",
-      icon: Share2,
-      image: "smm.png",
-      title: "Social Media Management",
-      description: "Build your brand, engage your audience, and drive business results across all social platforms.",
+      id: "graphic-design",
+      icon: Palette,
+      image: "graphics.png",
+      title: "Graphic Design",
+      description:
+        "Stunning visual content that captures attention, communicates your message, and strengthens your brand.",
       features: [
-        "Social media strategy development",
-        "Content creation and scheduling",
-        "Community management",
-        "Social advertising campaigns",
-        "Influencer partnerships",
-        "Analytics and reporting",
+        "Logo and brand identity design",
+        "Marketing collateral creation",
+        "Social media graphics",
+        "Infographics and data visualization",
+        "Print design",
+        "Brand style guides",
       ],
       benefits:
-        "Grow your social following by 300%+ and increase engagement rates. We help you build a loyal community around your brand.",
+        "Stand out with professional designs that reflect your brand's unique personality and resonate with your target audience.",
     },
     {
       id: "email-marketing",
@@ -75,22 +76,21 @@ export default function ServicesPage() {
         "Achieve email ROI of up to 42:1. Our targeted campaigns turn subscribers into customers and customers into brand advocates.",
     },
     {
-      id: "graphic-design",
-      icon: Palette,
-      image: "graphics.png",
-      title: "Graphic Design",
-      description:
-        "Stunning visual content that captures attention, communicates your message, and strengthens your brand.",
+      id: "social-media",
+      icon: Share2,
+      image: "smm.png",
+      title: "Social Media Management",
+      description: "Build your brand, engage your audience, and drive business results across all social platforms.",
       features: [
-        "Logo and brand identity design",
-        "Marketing collateral creation",
-        "Social media graphics",
-        "Infographics and data visualization",
-        "Print design",
-        "Brand style guides",
+        "Social media strategy development",
+        "Content creation and scheduling",
+        "Community management",
+        "Social advertising campaigns",
+        "Influencer partnerships",
+        "Analytics and reporting",
       ],
       benefits:
-        "Stand out with professional designs that reflect your brand's unique personality and resonate with your target audience.",
+        "Grow your social following by 300%+ and increase engagement rates. We help you build a loyal community around your brand.",
     },
     {
       id: "content-creation",
@@ -173,14 +173,6 @@ export default function ServicesPage() {
                   </Button>
                 </div>
                 <div className={`animate-fade-in ${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  {/* <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-                    <img
-                      // src={`/.jpg?height=500&width=700&query=${service.title.toLowerCase().replace(/\s+/g, "+")}`}
-                      src={`/services/${service.image}`}
-                      alt={service.title}
-                      className="object-cover w-full h-full"
-                    />
-                  </div> */}
                   <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl group">
                     <img
                       src={`/services/${service.image}`}

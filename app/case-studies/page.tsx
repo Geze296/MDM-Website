@@ -10,7 +10,7 @@ export default function CaseStudiesPage() {
     {
       client: "Allusion Barber Shop",
       industry: "Barber Shop",
-      url:"https://allusionsbarbershop.com/",
+      url: "https://allusionsbarbershop.com/",
       challenge:
         "Their website looked like it belonged to another decade. It featured pixelated photos, broken links, and inconsistent fonts (including Comic Sans). Navigation was confusing, key information was buried, and there was no real sense of branding or professionalism.",
       solution:
@@ -27,7 +27,7 @@ export default function CaseStudiesPage() {
     {
       client: "Air Jamaica",
       industry: "Virtual Airline",
-      url:"https://www.airjamaicavirtual.org/",
+      url: "https://www.airjamaicavirtual.org/",
       challenge:
         "Outdated Static Website: What was once a basic website could no longer support the interactive simulations, booking systems, and user-driven features central to the brand.",
       solution:
@@ -44,7 +44,7 @@ export default function CaseStudiesPage() {
     {
       client: "Lifted Meds",
       industry: "Cannabist",
-      url:"https://liftedmeds.com/",
+      url: "https://liftedmeds.com/",
       challenge: "Content implementation was weak: product categories were unclear, copy lacked hierarchy or clarity, there were broken links or missing information.",
       solution:
         "These improvements transformed the site from a confusing, low-credibility presence into a streamlined digital asset aligned with Lifted Meds goals.",
@@ -129,8 +129,12 @@ export default function CaseStudiesPage() {
                 </div>
 
                 <div className={`animate-fade-in ${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  <a href={study.url} target="_blank">
-                    <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl bg-gray-100">
+                  <a
+                    href={study.url}
+                    target="_blank"
+                    className="block group"
+                  >
+                    <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl bg-gray-100 transition-all duration-300 group-hover:shadow-2xl group-hover:shadow-primary/30 group-hover:-translate-y-2">
                       <img
                         src={`/case-studies/${study.image}`}
                         alt={study.client}

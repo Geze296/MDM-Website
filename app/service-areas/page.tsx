@@ -64,10 +64,10 @@ export default function ServiceAreasPage() {
           <div className="max-w-4xl mx-auto text-center animate-fade-in-up">
             <MapPin className="size-16 mx-auto mb-6 text-secondary" />
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 text-balance">
-              Proudly Serving Montana Businesses
+              Proudly Serving Businesses Around The World
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/90 leading-relaxed text-pretty">
-              From Kalispell to Bigfork and everywhere in between, we're your local digital marketing experts.
+              From everywhere across the globe, we're your digital marketing experts.
             </p>
           </div>
         </div>
